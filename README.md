@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Heihei03
 - 👀 I’m interested in ... programming games
 - 🌱 I’m currently learning ... software engineering
-- 💞️ I’m looking to collaborate on ... gamessss
+- 💞️ I’m looking to collaborate on ... games
 - 📫 How to reach me ... jcheihei2003@gmail.com
 
 <!---
