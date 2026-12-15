@@ -17,8 +17,6 @@ I'm a Computer Science graduate interested in software development and game prog
 - **Databases:** MySQL, MongoDB
 - **Tools:** Git, GitHub
 
-m
-
 <!---
 Heihei03/Heihei03 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
